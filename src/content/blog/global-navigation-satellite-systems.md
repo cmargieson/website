@@ -1,56 +1,47 @@
 ---
 title: "Global Navigation Satellite Systems"
-description: ""
-pubDate: 2022-06-07
+pubDate: 2026-12-02
 ---
-
 
 # Global Navigation Satellite Systems
 
-Navigation Satellite Systems use satellites to tell you where you are. If it can tell you your location anywhere in the world, it's called a Global Navigation Satellite System (GNSS).
+Navigation satellite systems use orbiting satellites to calculate your location. A **Global Navigation Satellite System (GNSS)** provides coverage anywhere on Earth.
 
-There are four GNSS:
+Four major GNSS constellations operate globally:
 
-- The United States' Global Positioning System (GPS)
+- **GPS** (United States)
+- **GLONASS** (Russia)
+- **BeiDou (BDS)** (China)
+- **Galileo** (European Union)
 
-- Russia's Global Navigation Satellite System (GLONASS)
+Each constellation maintains roughly 24 or more operational satellites and works on the same principle. Satellites broadcast their position and the exact transmission time. Your receiver measures how long each signal takes to arrive, converts that travel time into distance, and combines distances from multiple satellites to find your position.
 
-- China's BeiDou Navigation Satellite System (BDS)
-
-- European Union's Galileo
-
-All four systems consist of 24 operational satellites and each system operates similarly. Each satellite sends a signal containing its position and the exact time. The time it takes for this signal to reach your receiver is directly related to the distance between you and the satellite. By comparing the signal's time of transmission with the time it's received, your receiver can determine its distance from multiple satellites to calculate your position.
-
-| Number of Satellites | Position                                                                                                                                                                          |
-| :------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|          1           | Your location could be any point on a sphere centered on the satellite.                                                                                                           |
-|          2           | Your location could be any point on a circle at the intersection of two spheres, each centered on a different satellite.                                                          |
-|          3           | Your location could be at one of two points at the intersection of three spheres, each centered on a different satellite. One point will have an impossible location or velocity. |
-|          4           | Your location and altitude can be calculated. Four satellites allows for more accurate receiver clock synchronization, as your receiver can compare its time to multiple sources. |
+| Satellites | Position Result |
+| :---: | :--- |
+| **1** | Any point on a sphere centered on the satellite. |
+| **2** | Any point on the circle where two spheres intersect. |
+| **3** | One of two points where three spheres intersect. One point represents an impossible location or speed. |
+| **4** | Your 3D position (including altitude) and a synchronized receiver clock time. Comparing multiple signals corrects receiver clock drift. |
 
 ## GNSS Errors
 
-GNSS positions are accurate to about 15 metres. Inaccuracies in GNSS positions arise due to:
+Single-frequency GNSS positions typically fall within about 15 metres of the true location. Errors come from several sources:
 
-- **Signal arrival calculation errors.** Your receiver can calculate signal travel time to within 10 nanoseconds. Since signals travel over a large distance at the speed of light, this still represents a position error of about three metres.
+- **Signal arrival calculation.** Receivers measure signal travel time to about 10 nanoseconds. At the speed of light, 10 nanoseconds equals roughly 3 metres of error.
+- **Atmospheric delays.** Signals slow down or bend as they pass through the atmosphere. Error is lowest directly overhead and rises near the horizon, where the signal travels through more atmosphere. This includes dispersion in the ionosphere and delays from humidity and pressure in the troposphere.
+- **Multipath effects.** Signals bounce off nearby surfaces such as buildings and mountains before reaching the receiver. Moving vehicles often show obvious position jumps when reflections dominate.
+- **Ephemeris and clock errors.** Orbit predictions (ephemeris data) and satellite clocks can drift slightly from true values.
+- **Dilution of precision (DOP).** Satellite geometry shapes accuracy. Satellites clustered close together create high DOP (lower accuracy); satellites spread wide across the sky create low DOP (higher accuracy).
 
-- **Atmospheric effects.** The speed of GNSS signals can vary as they travel through the atmosphere. These error is smallest when the satellite is directly overhead and becomes greater for satellites nearer the horizon where the path through the atmosphere is longer. Atmospheric effects include signal dispersion in the ionosphere and the effect of humidity and pressure in the troposphere.
-
-- **Multipath effects.** Signals can bounce off objects like buildings and mountains. This is less of an issue in moving vehicles, where the reflected signals result in obviously innacurate positions.
-
-- **Ephemeris and clock errors.** The satellite's position data (ephemeris) and its internal clock may not be perfectly accurate.
-
-- **Dilution of precision (DOP).** DOP tells you how much the accuracy of your location is affected by the arrangement of satellites in the sky. When satellites are close together, your location is less accurate (high DOP). When they're spread out, your location is more accurate (low DOP).
-
-| Source                     | Effect (m) |
-| :------------------------- | :--------: |
-| Signal arrival calculation |     3      |
-| Ionospheric dispersion     |     5      |
-| Tropospheric effects       |    0.5     |
-| Multipath effects          |     1      |
-| Ephemeris errors           |    2.5     |
-| Clock errors               |     2      |
+| Error Source | Typical Effect (m) |
+| :--- | :---: |
+| Signal arrival calculation | 3 |
+| Ionospheric dispersion | 5 |
+| Tropospheric effects | 0.5 |
+| Multipath effects | 1 |
+| Ephemeris errors | 2.5 |
+| Clock errors | 2 |
 
 ## Receiver Autonomous Integrity Monitoring (RAIM)
 
-Your GNSS receiver needs at least five satellites to perform RAIM or fault detection. RAIM performs consistency checks by comparing the location result from different groups of satellites. The receiver provides an alert if the results are inconsistent.
+A receiver needs at least **five satellites** to run RAIM fault detection. RAIM checks consistency by comparing position solutions across different satellite subsets and alerts the user if the results conflict.
