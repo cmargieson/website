@@ -6,185 +6,112 @@ pubDate: 2024-12-19
 
 # Marine Radios
 
-VHF and HF radios can transmit messages to all stations within range. VHF (Very High Frequency) radio provides short-range communication suitable for coastal areas. HF (High Frequency) radio enables communication over much greater distances, often spanning entire continents.
+Marine communication devices serve distinct ranges and purposes:
 
-Satellite phones provide private, point-to-point communication, enabling direct calls to individuals globally.
-
-Emergency Position-indicating Radio-beacons (EPIRBs) are designed to automatically transmit distress signals to alert rescue services worldwide.
+* **VHF (Very High Frequency) radios** broadcast short-range messages to nearby stations in coastal areas.
+* **HF (High Frequency) radios** broadcast long-range messages across entire continents.
+* **Satellite phones** make private, point-to-point calls anywhere in the world.
+* **EPIRBs (Emergency Position-Indicating Radio Beacons)** automatically transmit distress signals to alert global rescue services.
 
 ## Legislation
 
-The Australian Communications and Media Authority (ACMA) regulates Australia's radio communications and telecommunications under the Radio Communications Act 1992 and other legislation.
+The Australian Communications and Media Authority (ACMA) regulates radio communications under the *Radiocommunications Act 1992*.
 
-The Radio Communications Act regulates the use of radio frequencies. Very High Frequency (VHF) equipment is licensed under the General Maritime Ship Station class, requiring no individual applications or fees. Each piece of High Frequency (HF) equipment requires an individual station license issued by ACMA.
-
-You must hold the necessary qualifications to operate VHF or HF marine radio equipment:
-
-- To operate a station with **VHF equipment**, you must have a **Short Range Operator Certificate of Proficiency (SROCP)**
-
-- To operate a station with **HF equipment**, you must have a **Long Range Operator Certificate of Proficiency (LROCP)**
-
-The radio is under the control of the vessel's master, skipper, or safety officer.
+* **Licensing:** VHF equipment operates under a class license and requires no individual application or fee. Each HF radio requires an individual station license from ACMA.
+* **Qualifications:** You must hold a **Short Range Operator Certificate of Proficiency (SROCP)** to operate a VHF radio, and a **Long Range Operator Certificate of Proficiency (LROCP)** to operate an HF radio.
+* **Control:** The vessel's master, skipper, or safety officer controls the radio.
 
 ## Radio Waves
 
-A hertz (Hz) is a unit of frequency that measures how often something happens per second. For example, if something vibrates 10 times per second, it has a frequency of 10 hertz.
+Frequency measures how many times a wave vibrates per second in hertz (Hz). For example, 10 vibrations per second equals 10 Hz.
 
-The electromagnetic spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.
+Radio waves sit at the lowest frequency end of the electromagnetic spectrum (3 Hz to 3,000 GHz). The International Telecommunication Union (ITU) assigns marine radios to the VHF and HF bands:
 
-The electromagnetic spectrum is organized by frequency, radio waves have lowest frequencies in the electromagnetic spectrum. The radio spectrum includes frequencies from 3 Hz to 3,000,000,000,000 Hz (3,000 GHz).
-
-The radio spectrum is allocated by the International Telecommunication Union (ITU) for different radio technologies. Marine radio is allocated to frequencies in the Very High Frequency (VHF) and High Frequency (HF) spectrum.
-
-| Name                | Abbreviation | Frequency    |
-| ------------------- | ------------ | ------------ |
-| Very High Frequency | VHF          | 30 - 300 MHz |
-| High Frequency      | HF           | 3 - 30 MHz   |
-
-- **VHF** signals travel as **ground waves** in a straight line and can only reach as far as the line of sight between antennas. VHF has a range of about **3 nm**.
-- **HF** signals travel as **sky waves** bouncing off the ionosphere increasing their range to **100 - 400 nm**.
+| Band | Abbreviation | Frequency | Wave Type | Typical Range |
+| :--- | :--- | :--- | :--- | :--- |
+| **Very High Frequency** | VHF | 30 – 300 MHz | Ground waves (line-of-sight) | ~3 nm (varies with antenna height) |
+| **High Frequency** | HF | 3 – 30 MHz | Sky waves (bounces off ionosphere) | 100 – 400 nm |
 
 ## Radio Equipment
 
 ### Transmitter and Receiver
 
-A transmitter generates radio waves by converting electrical signals into electromagnetic radiation. This radiation is then emitted through an antenna. A receiver is a device that captures these radio waves and converts them back into electrical signals. More powerful transmitters can send signals further. Very High Frequency (VHF) radios generally capped at 25 watts.
+A **transmitter** converts electrical signals into radio waves and sends them out through an antenna. A **receiver** captures radio waves and converts them back into electrical signals. Higher transmitter power sends signals further; marine VHF radios cap output at 25 watts.
 
-To reduce background noise, VHF radios feature a squelch control. This automatically mutes the speaker when no radio signal is being received. A comparable function, termed 'mute,' serves the same purpose on High Frequency (HF) radios.
+To block background static when no signal is present, VHF radios use a **squelch** control and HF radios use a **mute** control.
 
 ### Antenna
 
-A VHF antenna, typically a short vertical whip or rod, is significantly smaller and simpler in design compared to a larger HF antenna.
-
-An antenna tuning unit (ATU) on an HF radio improves power transfer by matching the impedance of the radio and its antenna. Impedance is the opposition to the flow of energy in the antenna. An antenna's impedance is different at different frequencies.
+VHF radios use a short vertical whip or rod antenna. HF radios require a much larger antenna paired with an **Antenna Tuning Unit (ATU)**. Because an antenna's electrical opposition (**impedance**) changes with frequency, the ATU matches the radio's impedance to the antenna's impedance to maximize power transfer.
 
 ### Power Supply
 
-**Voltage (V)** is **how strong** the electrical current is. **Ampere-Hours (Ah)** is **how much** electricity your battery can store
-
-- Connecting batteries in **series** increases the **voltage**.
-- Connecting batteries in **parallel** increases the **ampere hours**.
-
-Fuses are safety devices that protect electrical circuits from excessive current. If your device draws too much current, the fuse will interrupt the flow of electricity to prevent overheating and fire. You should only replace a fuse with the exact one recommended by the manufacturer.
-
-<details>
-<summary>Lead Acid Batteries</summary>
-
-The lead-acid battery was the first rechargeable battery. They have been superseded by sealed batteries that do not require maintenence.
-
-Each cell within a lead-acid battery produces 2 volts. A typical 12-volt car battery contains six cells connected in series.
-
-Lead-acid batteries produce hydrogen gas when being charged, which is highly flammable. Charging batteries need proper ventilation to prevent the accumulation of potentially explosive gases.
-
-Lead-acid batteries use sulfuric acid as their electrolyte. The specific gravity of the electrolyte reflects the battery's charge. A hydrometer is used to measure specific gravity. A fully charged lead-acid battery has a specific gravity of 1.250. You can replace eveporated electrolyte with distilled water - using sea water will cause the battery to self-discharge.
-
-</details>
+* **Voltage (V)** measures electrical pressure (how strong the current is). Connecting batteries in **series** increases voltage.
+* **Ampere-Hours (Ah)** measure battery capacity (how much energy it stores). Connecting batteries in **parallel** increases capacity.
+* **Fuses** protect circuits from excessive current by breaking the connection to prevent overheating and fire. Always replace a blown fuse with the exact rating specified by the manufacturer.
 
 ## Coast Stations
 
-Australia maintains two High Frequency (HF) coast stations: Wiluna in Western Australia for the west coast and Charleville in Queensland for the east coast. Both stations are centrally managed by the Rescue Coordination Centre (RCC) in Canberra, operating under the call-sign "RCC Australia".
+Australia operates two HF coast stations—Wiluna (WA) for the west coast and Charleville (QLD) for the east coast. The Rescue Coordination Centre (RCC) in Canberra manages both under the call sign **"RCC Australia"**.
 
-Services provided include:
+RCC Australia monitors HF voice and Digital Selective Calling (DSC) distress signals 24/7 and broadcasts weather warnings.
 
-- Continuous watch of HF distress signals
-- Continuous watch on HF DSC distress signals
-- HF Weather forecasts and warnings
-
-| HF                         | Purpose                                                                                                 |
-| -------------------------- | ------------------------------------------------------------------------------------------------------- |
-| 4125 kHz 6215 kHz 8291 kHz | Distress and Safety. Choose the lowest frequency and move to higher ones until you find one that works. |
-| 8176 kHz                   | Navigation Warnings. Broadcast 3 min prior to the hour (UTC).                                           |
+| HF Frequency | Purpose |
+| :--- | :--- |
+| **4125 kHz, 6215 kHz, 8291 kHz** | **Distress and Safety.** Start on the lowest frequency and move up until you make contact. |
+| **8176 kHz** | **Navigation Warnings.** Broadcast 3 minutes before each hour (UTC). |
 
 ## Limited Coast Stations
 
-States and territories operate Very High Frequency (VHF) limited coast stations, identified by the call-sign "Marine Radio" followed by the state's name.
+Australian states and territories operate VHF limited coast stations under the call sign **"Marine Radio [State Name]"** (e.g., *Marine Radio Victoria*). They monitor VHF distress channels 24/7 and manage local vessel safety, such as trip logging.
 
-| VHF Channel | Purpose                               |
-| ----------- | ------------------------------------- |
-| 6           | Ship to Rescue Aircraft               |
-| 16          | Distress, Safety and Calling.         |
-| 73          | Ship to Shore - Recreational Vessels. |
-| 72 & 77     | Ship to Ship - Recreational Vessels.  |
-
-Services provided include:
-
-- Watch of VHF distress signals
-- Watch on VHF DSC distress signals
-- Communications relating to the safety and movements of vessels in their area (for example Logging on and off)
+| VHF Channel | Purpose |
+| :--- | :--- |
+| **6** | Ship-to-rescue aircraft |
+| **16** | Distress, safety, and calling |
+| **72 & 77** | Ship-to-ship (recreational vessels) |
+| **73** | Ship-to-shore (recreational vessels) |
 
 ## Radio Calls and Messages
 
-Radio calls are short phrases used to initiate a communication. Radio messages are the content of the message being communicated.
+A **radio call** establishes contact; a **radio message** delivers the information. Always include your call sign or vessel identification when transmitting. The station you call controls how the exchange proceeds.
 
-Your call sign or identification must be included with every transmission. The receiving station (the one being called) has the primary authority to dictate how the communication will proceed.
+### Digital Selective Calling (DSC)
 
-### Digital Selective Calling
+DSC lets you ring a specific radio and propose a working channel before switching to voice. Because DSC sends digital data packets, it cuts through static and weak signals more reliably than voice.
 
-Digital Selective Calling (DSC) allows you to address your call to a specific radio and suggest a working frequency before switching to a voice channel to send your message. DSC calls are more reliable than voice communication, especially in noisy or weak signal conditions.
+Every DSC radio uses a unique nine-digit **Maritime Mobile Service Identity (MMSI)** number (three country digits plus six unique ID digits). Leading digits identify non-standard stations:
 
-Each radio equipped with DSC has a unique Maritime Mobile Service Identity (MMSI) number, similar to a phone number. In an emergency, a DSC distress call can be sent with the push of a button, automatically including the vessel's MMSI, position (if connected to a GPS), and the nature of the distress.
+| Leading Digit | Station Type |
+| :--- | :--- |
+| **0** | Coast station |
+| **1** | Search and rescue aircraft |
+| **8** | Handheld VHF radio |
 
-An MMSI is a nine-digit number. The first three digits are a country code, and the remaining six digits are a unique ID for that vessel.
+* **Sending a distress alert:** Press the dedicated distress button to broadcast your MMSI, GPS position (if connected), and nature of distress automatically.
+* **Receiving a distress alert:** Tune to **VHF Channel 16** (or the designated HF distress frequency) and listen for the follow-up voice message.
+* **Receiving a routine call:** Switch to the working channel specified in the alert.
 
-Numbers may be added to the beginning of the MMSI:
+### Routine Calls
 
-| Number | Station Type             |
-| ------ | ------------------------ |
-| 0      | Coast Station            |
-| 1      | Search & Rescue Aircraft |
-| 8      | Hand-held Radio          |
+1. **Select the calling channel:** Tune to VHF Channel 16 or an active HF calling/safety frequency.
+2. **Listen first:** Ensure the frequency is clear before transmitting.
+3. **Follow the call format:**
+   * **Call the station:** State the receiving station's call sign.
+   * **Identify yourself:** State your vessel name and call sign.
+   * **State your position:** Give your location (e.g., distance and bearing from a landmark).
+   * **State your request:** Briefly explain why you are calling.
+   * **Suggest a working channel:** Propose a channel for the conversation.
+   * **End with "Over":** Signal that you are waiting for a reply.
 
-When you receive a DSC call, determine if it is a distress or routine call. Distress alerts take highest priority.
-
-- **Distress Call:** Listen on channel 16 kHz for further information. The alert will usually be followed by a voice message explaining the situation.
-- **Routine Call:** Switch to the working channel indicated in the DSC call to communicate with the calling vessel.
-
-### Routine Calls and Messages
-
-To initiate a radio call:
-
-1. **Determine the correct frequency:** Ensure you are calling the station on a frequency they are actively monitoring. For Very High Frequency (VHF) this will be channel 16 for High Frequency (HF) it will be a distress, urgency or safety channel.
-
-2. **Check for clear frequency:** Before transmitting, listen to ensure the frequency is not in use by others.
-
-3. **Follow the correct format:** Structure your call as follows:
-   - **Call the station.** State the call sign or identification of the station you are contacting.
-   - **Identify yourself.** Provide your own call sign or identification.
-   - **State your position.** Indicate your location (e.g. distance and bearing).
-   - **Describe your request.** State the nature of your message.
-   - **Suggest a working frequency.** Propose a frequency for the actual message exchange.
-   - **End with "Over".** This indicates that you expect a response from the station.
-
-Example call:
-
-> New South Wales Marine Radio, this is sailing boat Illusion inside Sydney Heads with logon details. Suggest channel 73. Over.
-
-You have established communication once the station being called responds. You can now send the content of your message including your identity.
-
-Example message:
-
-> Illusion, registration alpha bravo charlie one two three november, inside Sydney Heads traveling North to Broken Bay arriving 1500. Three people on board. Mobile number: 0412 345 678. Over.
-
-### Distress Calls and Messages
+### Distress and Safety Calls
 
 :::warning
-Do not transmit false or misleading distress, urgency, or safety messages. This is a serious offense that can result in severe penalties, including imprisonment, under the Radio-communications Act 1992.
+Transmitting false or misleading distress, urgency, or safety messages is a serious offense under the *Radiocommunications Act 1992* and carries severe penalties, including imprisonment.
 :::
 
-Distress calls may be directed to a specific station or broadcast to all stations. Mayday is the most urgent, followed by Pan-Pan, and then Securite. Mayday has the highest priority and must be given immediate attention, even if other transmissions are in progress.
+Broadcast emergency calls to all stations or direct them to a specific station in strict order of priority:
 
-- **Mayday.** Used when there is an immediate threat to life.
-- **Pan-Pan.** Used when there is an urgent situation that does not immediately threaten life or threatens property.
-- **Securite.** Used to transmit important navigational or safety information.
-
-Distress calls follow the same format as routine calls, but instead of naming the station, you begin with "Mayday," "Pan-Pan," or "Securite" repeated three times.
-
-Example call:
-
-> Mayday, Mayday, Mayday. This is sailing boat Illusion, Illusion, Illusion.
-
-No response is expected after making a mayday call, broadcast your message after a brief pause. All other stations must stop transmitting.
-
-Example message:
-
-> Mayday Illusion. Three nautical miles East of Barrenjoey. Sinking. Three people on board. EPIRB activated. Over.
+1. **Mayday (Distress):** Immediate threat to life or vessel. Overrides all other transmissions.
+2. **Pan-Pan (Urgency):** Urgent situation involving vessel safety or a non-life-threatening medical issue.
+3. **Sécurité (Safety):** Important navigational hazards or severe weather warnings.
