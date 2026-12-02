@@ -1,53 +1,48 @@
 ---
 title: "Point of Equal Time"
-description: ""
-pubDate: 2023-09-09
+description: "Calculate the Point of Equal Time (PET) between two landing sites in flight planning."
+pubDate: 2026-12-02
 ---
 
 # Point of Equal Time
 
-The Point of Equal Time (PET), also known as the Critical Point (CP), is the location where it will take you the same amount of time to fly to either of two landing sites. The PET helps you determine which of the two landing sites is closer in case of an emergency. These two locations could be the start and end points of your flight, or any other two suitable places.
+The **Point of Equal Time (PET)**—also called the **Critical Point (CP)**—is the spot along your route where reaching either of two landing sites takes the exact same flight time. Use it to pick the faster diversion site during an emergency. Those two sites can be your departure and destination airports, or any two suitable runways.
 
-## Point of Equal Time Formula
-
-$$
-\text{Point of Equal Time} = \frac{ \text{distance} \times \text{speed to landing site a}}{\text{speed to landing site a} + \text{speed to landing Site b}}
-$$
-
-## Deriving the Point of Equal Time Formula
-
-The distance between you and the two landing sites is known:
-
-![alt](./pet-1.svg)
-
-The PET is somewhere between the two landing sites:
-
-![alt](./pet-2.svg)
-
-The PET is the distance from landing site a where it will take you the same amount of time to fly to either of the two landing sites; and time is defined as distance over speed:
+## Formula
 
 $$
-\frac{x}{\text{speed to landing site a}} = \frac{d-x}{\text{speed to landing site b}}
+\text{PET} = \frac{d \times v_a}{v_a + v_b}
 $$
 
-Solving this equation gives the PET formula:
+- $d$: Total distance between Site A and Site B
+- $v_a$: Ground speed toward Site A
+- $v_b$: Ground speed toward Site B
+
+## Deriving the Formula
+
+Start with the total distance $d$ between the two landing sites:
+
+![Total distance between landing sites A and B](./pet-1.svg)
+
+Place the PET at distance $x$ from Site A (and $d - x$ from Site B):
+
+![Point of Equal Time between landing sites A and B](./pet-2.svg)
+
+Since $\text{time} = \frac{\text{distance}}{\text{speed}}$, set flight time to Site A equal to flight time to Site B:
+
+$$
+\frac{x}{v_a} = \frac{d - x}{v_b}
+$$
+
+Solve for $x$:
 
 $$
 \begin{aligned}
-
-\frac{x}{a} &= \frac{d - x}{b} \\
-
-\frac{xb}{a} &= d-x \\
-
-xb &= a(d - x) \\
-
-xb &= da - xa \\
-
-xb + xa &= da \\
-
-x(a + b) &= da \\
-
-x &= \frac{da}{a + b}
-
+\frac{x}{v_a} &= \frac{d - x}{v_b} \\
+x v_b &= v_a(d - x) \\
+x v_b &= d v_a - x v_a \\
+x v_b + x v_a &= d v_a \\
+x(v_a + v_b) &= d v_a \\
+x &= \frac{d v_a}{v_a + v_b}
 \end{aligned}
 $$
