@@ -1,5 +1,5 @@
 ---
-title: "Charts"
+title: "Aeronautical Charts"
 pubDate: 2026-12-02
 ---
 
