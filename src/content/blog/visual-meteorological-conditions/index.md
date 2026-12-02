@@ -35,7 +35,7 @@ pubDate: 2026-12-02
 
 ## Class D Airspace (Regional Aerodromes)
 
-![Class D Airspace (Regional Aerodromes)](./vmc-c.svg)
+![Class D Airspace (Regional Aerodromes)](./vmc-d.svg)
 
 * Stay 600 m horizontally, 1,000 ft above, and 500 ft below cloud.
 * Maintain at least 5 km flight visibility.
