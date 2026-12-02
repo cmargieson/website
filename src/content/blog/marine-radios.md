@@ -1,7 +1,6 @@
 ---
 title: "Marine Radios"
-description: ""
-pubDate: 2024-12-19
+pubDate: 2026-12-02
 ---
 
 # Marine Radios
