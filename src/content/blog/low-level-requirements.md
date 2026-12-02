@@ -1,47 +1,52 @@
 ---
 title: "Low-level Requirements"
-description: ""
-pubDate: 2026-05-25
+pubDate: 2026-12-02
 ---
 
 # Low-level Requirements
 
 ## Minimum Height Rules
 
-- **Over a populous area or public gathering:** 1,000 ft above the highest feature or obstacle within a horizontal radius of 300 m of the point on the ground or water immediately below the helicopter.
+Maintain at least the following minimum heights above the highest feature or obstacle within a 300 m horizontal radius directly below the helicopter:
 
-- **Other areas:** 500 ft above the highest feature or obstacle within a horizontal radius of 300 m of the point on the ground or water immediately below the helicopter.
+- **Populous areas or public gatherings:** 1,000 ft
+- **All other areas:** 500 ft
 
-These limits do not apply during take-off and landing, conducting a forced or precautionary landing, or to avoid adverse weather conditions.
+### Exceptions
 
-To fly below these heights you need:
+These minimum heights do not apply when you are:
 
-- Helicopter category rating
-- Low-level rating, and
-- Conduct a risk assessment before the flight
+- Taking off or landing
+- Conducting a forced or precautionary landing
+- Avoiding adverse weather
 
-Aerial mustering, sling operations winching and rappelling have further training requirements.
+### Flying Below Minimum Heights
 
-## Low-level Endorsement Requirements
+To operate below these minimum heights, you must:
 
-You must receive at least 5 hours of dual low-level training.
+- Hold a helicopter category rating
+- Hold a low-level rating
+- Conduct a pre-flight risk assessment
 
-## Flight Review Requirements
+*Note: Aerial mustering, sling operations, winching, and rappelling require additional endorsement training.*
 
-You must have completed a low-level rating flight review within the previous 12 months.
+## Low-level Endorsement
 
-## Recent Experience Requirements
+Complete at least 5 hours of dual low-level flight training.
 
-You can only exercise the privileges of the rating if in the previous 6 months you have:
+## Flight Review
 
-- Completed at least 2 hours of low‑level operations, or
+Complete a low-level rating flight review every 12 months.
 
-- Been assessed as competent to conduct low‑level operations by a flight instructor who holds a low‑level training endorsement, or
+## Recent Experience
 
-- Completed an operator proficiency check in low‑level operations, or
+To exercise the privileges of your low-level rating, complete at least one of the following within the previous 6 months:
 
-- Completed a flight review for the rating within the previous 6 months.
+- Fly at least 2 hours of low-level operations
+- Pass a competency assessment with a flight instructor who holds a low-level training endorsement
+- Complete an operator proficiency check in low-level operations
+- Complete a low-level rating flight review
 
 ## External Links
 
-- [Flight Crew Licensing (Part 61)](https://www.casa.gov.au/rules/regulatory-framework/casr/part-61-casr-flight-crew-licensing): Flight crew licences, ratings and endorsements. Low‑level ratings subpart 61.Q.
+- [Flight Crew Licensing (Part 61)](https://www.casa.gov.au/rules/regulatory-framework/casr/part-61-casr-flight-crew-licensing): Flight crew licences, ratings, and endorsements (see Subpart 61.Q for low-level ratings).
