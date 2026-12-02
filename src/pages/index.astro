@@ -2,46 +2,38 @@
 import BaseHead from "../components/BaseHead.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 import { getPosts } from "../lib/posts";
 
 const posts = await getPosts();
-
-const postsByYear = posts.reduce(
-  (acc, post) => {
-    const year = post.data.pubDate.getFullYear();
-    if (!acc[year]) {
-      acc[year] = [];
-    }
-    acc[year].push(post);
-    return acc;
-  },
-  {} as Record<number, typeof posts>,
+const postsByYear = Map.groupBy(posts, (post) =>
+  post.data.pubDate.getFullYear(),
 );
-
-const years = Object.keys(postsByYear).sort((a, b) => Number(b) - Number(a));
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
-    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+    <BaseHead />
   </head>
   <body>
     <Header />
     <main>
       <section>
         {
-          years.map((year) => (
+          [...postsByYear].map(([year, yearPosts]) => (
+            <>
               <h2 class="year-heading">{year}</h2>
               <ul>
-                {postsByYear[Number(year)].map((post) => (
+                {yearPosts.map((post) => (
                   <li>
                     <a href={`/blog/${post.id}/`}>{post.data.title}</a>
-                    {import.meta.env.DEV && post.data.draft && <span> (draft)</span>}
+                    {import.meta.env.DEV && post.data.draft && (
+                      <span> (draft)</span>
+                    )}
                   </li>
                 ))}
               </ul>
+            </>
           ))
         }
       </section>

@@ -3,6 +3,12 @@ import "water.css/out/light.css";
 import "katex/dist/katex.min.css";
 import { SITE_TITLE, SITE_DESCRIPTION } from "../consts";
 
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title = SITE_TITLE, description = SITE_DESCRIPTION } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -22,11 +28,11 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
   href={new URL("rss.xml", Astro.site)}
 />
 
-<title>{SITE_TITLE}</title>
-<meta name="title" content={SITE_TITLE} />
-<meta name="description" content={SITE_DESCRIPTION} />
+<title>{title}</title>
+<meta name="title" content={title} />
+<meta name="description" content={description} />
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content={canonicalURL} />
-<meta property="og:title" content={SITE_TITLE} />
-<meta property="og:description" content={SITE_DESCRIPTION} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
