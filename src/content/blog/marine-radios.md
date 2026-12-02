@@ -105,9 +105,7 @@ Every DSC radio uses a unique nine-digit **Maritime Mobile Service Identity (MMS
 
 ### Distress and Safety Calls
 
-:::warning
 Transmitting false or misleading distress, urgency, or safety messages is a serious offense under the *Radiocommunications Act 1992* and carries severe penalties, including imprisonment.
-:::
 
 Broadcast emergency calls to all stations or direct them to a specific station in strict order of priority:
 
