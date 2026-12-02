@@ -1,6 +1,5 @@
 ---
 title: "CPLH Exam Results"
-description: ""
 pubDate: 2022-02-15
 draft: true
 ---
